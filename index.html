@@ -55,9 +55,14 @@ header nav{flex-wrap:wrap;gap:8px 19px}
 .role{font-size:15px;margin:3px 0 6px}.role a{font-weight:550}
 .work{color:var(--muted)}.work{max-width:75ch}
 .block{padding-bottom:24px}
-.pub-nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:600}
-.pub-nav a{text-decoration:underline}
 .pub-group{margin-top:30px}
+.pub-group:first-of-type{margin-top:18px}
+.oral{color:#ad2836;font-size:16px;font-weight:750}
+.authors sup{cursor:help;line-height:0}
+.awards{list-style:none;margin:0;padding:0}
+.awards li{display:grid;grid-template-columns:6em 1fr;gap:8px;align-items:baseline;padding:6px 0}
+.awards .years{font-variant-numeric:tabular-nums}
+#education{grid-column:1 / -1}
 .pub-group>h3{font:500 24px/1.25 Georgia,serif;letter-spacing:-.02em;padding-bottom:10px;border-bottom:1px solid var(--rule)}
 .pub-group,.paper,.background-grid section{scroll-margin-top:20px}
 .background-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px 42px;margin-top:24px}
@@ -66,19 +71,14 @@ header nav{flex-wrap:wrap;gap:8px 19px}
 @media(max-width:660px){.background-grid{grid-template-columns:1fr}.pub-group>h3{font-size:21px}}
 @media(max-width:720px){header nav{gap:6px 15px}header nav .brand{flex-basis:100%}.record-head{flex-direction:column}.position{grid-template-columns:54px minmax(0,1fr);gap:12px}.org-mark{width:54px;height:54px}.org-mark img{width:44px;height:44px}.date{font-size:13px}.block{padding-bottom:18px}}
 </style></head><body>
-<header><nav aria-label="Main"><a class="brand" href="#about">Dohoon Kim</a><a href="#research">Publications</a><a href="#experience">Experience</a><a href="#background">Background</a><a href="CV.pdf">CV</a></nav></header>
+<header><nav aria-label="Main"><a class="brand" href="#about">Dohoon Kim</a><a href="#research">Publications</a><a href="#experience">Experience</a><a href="#honors">Honors &amp; Awards</a><a href="#background">Background</a><a href="CV.pdf">CV</a></nav></header>
 <main><section class="intro" id="about"><div>
 <h1>Dohoon Kim <span class="ko" lang="ko">김도훈</span></h1>
-<p class="affil">PhD student · Seoul National University<br><a href="https://mindlab-snu.notion.site/">Machine Intelligence and Data Science Lab</a> · Advisor: Taesup Moon</p>
-<p>Can a vision-language model tell which kinds of visual tasks it struggles with? I study <a href="#vlm">capability-level metacognition</a> as a step toward models that can identify where they need to improve.</p>
-<p>I also study how models can <a href="#domix">combine knowledge across domains</a>, <a href="#prisp">adapt to a user from a few examples</a>, and <a href="#axis-lora">retrieve personal memories</a> using lightweight adapters.</p>
+<p class="affil">PhD student · Seoul National University<br>Machine Intelligence and Data Science Lab · Advised by Taesup Moon</p>
+<p>I study how language and vision-language models can adapt efficiently to new domains and individual users. My research spans modular fine-tuning, privacy-preserving personalization from a few examples, and personal memory retrieval. I’m also interested in how models can build on what they already know as they learn from new data and interactions.</p>
 <div class="links"><a href="mailto:dohoon.kim@snu.ac.kr">Email</a><a href="CV.pdf">CV</a><a href="https://scholar.google.com/citations?user=nLLBm0sAAAAJ">Google Scholar</a><a href="https://github.com/dohoonkim-ai">GitHub</a><a href="https://www.linkedin.com/in/dohoon-kim-651b21304/">LinkedIn</a></div>
 </div><img class="avatar" alt="Dohoon Kim" src="assets/dohoon-kim.webp" width="500" height="520"></section>
 <section class="block" id="research"><h2>Publications</h2>
-<nav class="pub-nav" aria-label="Publication types"><a href="#conferences">Conference Papers</a>
-<a href="#preprints">Preprints &amp; Workshop Papers</a>
-<a href="#reports">Technical Reports</a></nav>
-<p class="authors">* Equal contribution</p>
 <section class="pub-group" id="conferences">
 <h3>Conference Papers</h3>
 <article class="paper" id="axis-lora">
@@ -87,7 +87,7 @@ header nav{flex-wrap:wrap;gap:8px 19px}
 </article>
 <article class="paper" id="prisp">
   <a class="figure" href="assets/publications/prisp.webp" aria-label="View figure: Two stages of few-shot adaptation in PRISP"><img src="assets/publications/prisp.webp" alt="Two stages of few-shot adaptation in PRISP" loading="lazy" decoding="async"></a>
-  <div class="paper-copy"><div class="venue">ACL 2026 · Oral</div><h4><a href="https://aclanthology.org/2026.acl-long.1146/">PRISP: Privacy-Safe Few-Shot Personalization via Lightweight Adaptation</a></h4><p class="authors">Junho Park*, <strong>Dohoon Kim</strong>*, Taesup Moon</p><p class="summary">Lightweight adaptation personalizes a model from a few user examples without sharing data across users.</p><div class="resources"><a href="https://aclanthology.org/2026.acl-long.1146/">Paper</a><a href="https://dohoonkim-ai.github.io/PRISP-page/">Project page</a></div></div>
+  <div class="paper-copy"><div class="venue">ACL 2026 · <strong class="oral">Oral Presentation</strong></div><h4><a href="https://aclanthology.org/2026.acl-long.1146/">PRISP: Privacy-Safe Few-Shot Personalization via Lightweight Adaptation</a></h4><p class="authors">Junho Park<sup title="Equal contribution" aria-label="Equal contribution">*</sup>, <strong>Dohoon Kim</strong><sup title="Equal contribution" aria-label="Equal contribution">*</sup>, Taesup Moon</p><p class="summary">Lightweight adaptation personalizes a model from a few user examples without sharing data across users.</p><div class="resources"><a href="https://aclanthology.org/2026.acl-long.1146/">Paper</a><a href="https://dohoonkim-ai.github.io/PRISP-page/">Project page</a></div></div>
 </article>
 <article class="paper" id="domix">
   <a class="figure" href="assets/publications/domix.webp" aria-label="View figure: Parallel domain training and adapter composition in DoMIX"><img src="assets/publications/domix.webp" alt="Parallel domain training and adapter composition in DoMIX" loading="lazy" decoding="async"></a>
@@ -95,7 +95,7 @@ header nav{flex-wrap:wrap;gap:8px 19px}
 </article>
 <article class="paper" id="mafa">
   <a class="figure" href="assets/publications/mafa.webp" aria-label="View figure: MAFA training diagram with a connection discriminator and corrected labels"><img src="assets/publications/mafa.webp" alt="MAFA training diagram with a connection discriminator and corrected labels" loading="lazy" decoding="async"></a>
-  <div class="paper-copy"><div class="venue">CVPR 2024</div><h4><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Byun_MAFA_Managing_False_Negatives_for_Vision-Language_Pre-training_CVPR_2024_paper.pdf">MAFA: Managing False Negatives for Vision-Language Pre-training</a></h4><p class="authors">Jaeseok Byun*, <strong>Dohoon Kim</strong>*, Taesup Moon</p><p class="summary">MAFA detects mismatched training labels when a supposedly negative image–text pair is a valid match.</p><div class="resources"><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Byun_MAFA_Managing_False_Negatives_for_Vision-Language_Pre-training_CVPR_2024_paper.pdf">Paper</a><a href="https://github.com/jaeseokbyun/MAFA">Code</a></div></div>
+  <div class="paper-copy"><div class="venue">CVPR 2024</div><h4><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Byun_MAFA_Managing_False_Negatives_for_Vision-Language_Pre-training_CVPR_2024_paper.pdf">MAFA: Managing False Negatives for Vision-Language Pre-training</a></h4><p class="authors">Jaeseok Byun<sup title="Equal contribution" aria-label="Equal contribution">*</sup>, <strong>Dohoon Kim</strong><sup title="Equal contribution" aria-label="Equal contribution">*</sup>, Taesup Moon</p><p class="summary">MAFA detects mismatched training labels when a supposedly negative image–text pair is a valid match.</p><div class="resources"><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Byun_MAFA_Managing_False_Negatives_for_Vision-Language_Pre-training_CVPR_2024_paper.pdf">Paper</a><a href="https://github.com/jaeseokbyun/MAFA">Code</a></div></div>
 </article>
 </section>
 <section class="pub-group" id="preprints">
@@ -106,7 +106,7 @@ header nav{flex-wrap:wrap;gap:8px 19px}
 </article>
 <article class="paper" id="osma">
   <a class="figure" href="assets/publications/osma.webp" aria-label="View figure: Matched robot navigation scenes with different household obstacles"><img src="assets/publications/osma.webp" alt="Matched robot navigation scenes with different household obstacles" loading="lazy" decoding="async"></a>
-  <div class="paper-copy"><div class="venue">SPAIS Workshop at CoRL 2026</div><h4><a href="https://arxiv.org/abs/2610.34674">Benchmarking Obstacle-Conditioned Safety in Foundation Model-Based Household Navigation</a></h4><p class="authors">Hyunwoong Bae*, Jisu Han*, Jiyeon Choi, <strong>Dohoon Kim</strong>, Taesup Moon</p><p class="summary">OSMA-Bench tests whether robots adjust speed and clearance when only the obstacle changes.</p><div class="resources"><a href="https://arxiv.org/abs/2610.34674">arXiv</a><a href="https://openreview.net/forum?id=AJRRFCkFI1">Workshop</a><a href="https://osma-bench.github.io/">Project page</a></div></div>
+  <div class="paper-copy"><div class="venue">SPAIS Workshop at CoRL 2026</div><h4><a href="https://arxiv.org/abs/2610.34674">Benchmarking Obstacle-Conditioned Safety in Foundation Model-Based Household Navigation</a></h4><p class="authors">Hyunwoong Bae<sup title="Equal contribution" aria-label="Equal contribution">*</sup>, Jisu Han<sup title="Equal contribution" aria-label="Equal contribution">*</sup>, Jiyeon Choi, <strong>Dohoon Kim</strong>, Taesup Moon</p><p class="summary">OSMA-Bench tests whether robots adjust speed and clearance when only the obstacle changes.</p><div class="resources"><a href="https://arxiv.org/abs/2610.34674">arXiv</a><a href="https://openreview.net/forum?id=AJRRFCkFI1">Workshop</a><a href="https://osma-bench.github.io/">Project page</a></div></div>
 </article>
 </section>
 <section class="pub-group" id="reports">
@@ -137,6 +137,15 @@ header nav{flex-wrap:wrap;gap:8px 19px}
     </div>
   </article>
 </section>
+<section class="block" id="honors">
+<h2>Honors &amp; Awards</h2>
+<ul class="awards">
+  <li><span class="years">2026</span><span>Youlchon AI Star Scholarship</span></li>
+  <li><span class="years">2025</span><span>Qualcomm Innovation Fellowship Korea, Winner for <a href="#domix">DoMIX</a></span></li>
+  <li><span class="years">2019–2021</span><span>Nonghyup Scholarship</span></li>
+  <li><span class="years">2015–2017</span><span>National Science and Engineering Scholarship</span></li>
+</ul>
+</section>
 <section class="block" id="background">
 <h2>Background</h2>
 <div class="background-grid">
@@ -144,12 +153,6 @@ header nav{flex-wrap:wrap;gap:8px 19px}
 <p><strong>Seoul National University</strong></p>
 <p>M.S./Ph.D. program in Electrical and Computer Engineering <span class="years">· 2022–present</span></p>
 <p>B.S. in Mechanical and Aerospace Engineering, <i>summa cum laude</i>. Double major in Computer Science and Engineering <span class="years">· 2022</span></p>
-</section>
-<section id="honors"><h3>Honors &amp; Scholarships</h3>
-<p>Youlchon AI Star Scholarship <span class="years">· 2026</span></p>
-<p>Qualcomm Innovation Fellowship Korea, winner for <a href="#domix">DoMIX</a> <span class="years">· 2025</span></p>
-<p>Nonghyup Scholarship <span class="years">· 2019–2021</span></p>
-<p>National Science and Engineering Scholarship <span class="years">· 2015–2017</span></p>
 </section>
 <section id="activities"><h3>Talks &amp; Service</h3>
 <p>Invited talk on <a href="#domix">DoMIX</a> at Qualcomm Korea <span class="years">· Jan 2026</span></p>
