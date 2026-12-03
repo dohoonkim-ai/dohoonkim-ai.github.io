@@ -71,14 +71,27 @@ header nav{flex-wrap:wrap;gap:8px 19px}
 .years{color:var(--muted);font-size:14px}
 @media(max-width:660px){.background-grid{grid-template-columns:1fr}.pub-group>h3{font-size:21px}}
 @media(max-width:720px){header nav{gap:6px 15px}header nav .brand{flex-basis:100%}.record-head{flex-direction:column}.position{grid-template-columns:54px minmax(0,1fr);gap:12px}.org-mark{width:54px;height:54px}.org-mark img{width:44px;height:44px}.date{font-size:13px}.block{padding-bottom:18px}}
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:baseline;padding:4px 0;font-size:15px}
+.news time{color:var(--muted);font-variant-numeric:tabular-nums}
 </style></head><body>
 <header><nav aria-label="Main"><a class="brand" href="#about">Dohoon Kim</a><a href="#research">Publications</a><a href="#experience">Experience</a><a href="#honors">Honors &amp; Awards</a><a href="#background">Background</a><a href="CV.pdf">CV</a></nav></header>
 <main><section class="intro" id="about"><div>
 <h1>Dohoon Kim <span class="ko" lang="ko">김도훈</span></h1>
 <p class="affil">PhD student · Seoul National University<br>Machine Intelligence and Data Science Lab · Advised by Taesup Moon</p>
-<p>I study how language and vision-language models can adapt efficiently to new domains and individual users. My research spans modular fine-tuning, privacy-preserving personalization from a few examples, and personal memory retrieval. As users’ needs evolve, I’m interested in how models can keep adapting through new interactions while retaining what they’ve learned.</p>
+<p>My research focuses on efficient, modular adaptation of language and vision-language models across domains and users. I study how to combine knowledge using lightweight adapters, personalize models from a few examples while preserving privacy, and retrieve information from personal memories.</p>
+<p>I’m interested in self-evolving models and how knowing where a model stores knowledge can guide what to update as it learns from new data and interactions.</p>
 <div class="links"><a href="mailto:dohoon.kim@snu.ac.kr">Email</a><a href="CV.pdf">CV</a><a href="https://scholar.google.com/citations?user=nLLBm0sAAAAJ">Google Scholar</a><a href="https://github.com/dohoonkim-ai">GitHub</a><a href="https://www.linkedin.com/in/dohoon-kim-651b21304/">LinkedIn</a></div>
 </div><img class="avatar" alt="Dohoon Kim" src="assets/dohoon-kim.webp" width="500" height="520"></section>
+<section class="block" id="news">
+<h2>News</h2>
+<ul class="news">
+  <li><time datetime="2026-11">Nov 2026</time><span>Our <a href="#vlm">preprint on capability-level metacognition in VLMs</a> is on arXiv.</span></li>
+  <li><time datetime="2026-10">Oct 2026</time><span><a href="#axis-lora">Axis-LoRA</a> appeared in the EMNLP 2026 proceedings.</span></li>
+  <li><time datetime="2026-09">Sep 2026</time><span>I received the Youlchon AI Star Scholarship.</span></li>
+  <li><time datetime="2026-07">Jul 2026</time><span>We gave an <strong>oral presentation</strong> on <a href="#prisp">PRISP</a> at ACL 2026.</span></li>
+</ul>
+</section>
 <section class="block" id="research"><h2>Publications</h2>
 <section class="pub-group" id="conferences">
 <h3>Conference Papers</h3>
